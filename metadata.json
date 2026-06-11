@@ -1,0 +1,6 @@
+{
+  "name": "Linus Hardwick Photography",
+  "description": "The professional photography portfolio of Linus Hardwick, showcasing cinematic street, architecture, landscape, and portrait photography with camera EXIF details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
